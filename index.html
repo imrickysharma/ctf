@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Trade Shifts - Tracking Manufacturing & Investment Migration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__top">
+                <div class="header__branding">
+                    <h1 class="header__title">Global Trade Shifts</h1>
+                    <p class="header__subtitle">Tracking Manufacturing & Investment Migration from China</p>
+                </div>
+                <button class="header__menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="header__nav" id="headerNav">
+                <ul class="nav__list">
+                    <li><button class="nav__item nav__item--active" data-category="All News">All News</button></li>
+                    <li><button class="nav__item" data-category="India">India</button></li>
+                    <li><button class="nav__item" data-category="Vietnam">Vietnam</button></li>
+                    <li><button class="nav__item" data-category="Philippines">Philippines</button></li>
+                    <li><button class="nav__item" data-category="Southeast Asia">Southeast Asia</button></li>
+                </ul>
+                
+                <div class="header__search">
+                    <input type="search" id="searchInput" class="search__input form-control" placeholder="Search news...">
+                    <button class="search__button" id="searchButton" aria-label="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="main__layout">
+                <section class="content">
+                    <div class="filter-bar">
+                        <div class="filter-bar__left">
+                            <span class="filter-bar__label">Filter by:</span>
+                            <span class="filter-bar__active" id="activeFilter">All News</span>
+                        </div>
+                        <button class="btn btn--outline btn--sm" id="resetFilters">Reset Filters</button>
+                    </div>
+
+                    <section class="featured-news" id="featuredNews">
+                        <h2 class="section__title">Featured Stories</h2>
+                        <div class="featured-news__grid" id="featuredGrid"></div>
+                    </section>
+
+                    <section class="news-grid" id="newsGrid">
+                        <h2 class="section__title">Latest News</h2>
+                        <div class="news-grid__container" id="newsContainer"></div>
+                    </section>
+
+                    <div class="loading-state hidden" id="loadingState">
+                        <div class="loading-spinner"></div>
+                        <p>Loading news...</p>
+                    </div>
+
+                    <div class="no-results hidden" id="noResults">
+                        <div class="no-results__icon">📰</div>
+                        <h3>No articles found</h3>
+                        <p>Try adjusting your search or filter criteria</p>
+                    </div>
+                </section>
+
+                <aside class="sidebar">
+                    <div class="sidebar__section">
+                        <h3 class="sidebar__title">Latest Updates</h3>
+                        <div class="latest-updates" id="latestUpdates"></div>
+                    </div>
+
+                    <div class="sidebar__section">
+                        <h3 class="sidebar__title">Popular Categories</h3>
+                        <div class="popular-categories">
+                            <button class="category-tag category-tag--active" data-category="All News">All News</button>
+                            <button class="category-tag" data-category="India">India</button>
+                            <button class="category-tag" data-category="Vietnam">Vietnam</button>
+                            <button class="category-tag" data-category="Philippines">Philippines</button>
+                            <button class="category-tag" data-category="Southeast Asia">Southeast Asia</button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar__section">
+                        <h3 class="sidebar__title">Trusted Sources</h3>
+                        <div class="sources-list" id="sourcesList"></div>
+                    </div>
+
+                    <div class="sidebar__section">
+                        <div class="newsletter-signup">
+                            <h3 class="newsletter__title">Stay Updated</h3>
+                            <p class="newsletter__description">Get the latest trade shift news delivered to your inbox</p>
+                            <form class="newsletter__form" id="newsletterForm">
+                                <input type="email" class="form-control newsletter__input" placeholder="Enter your email" required>
+                                <button type="submit" class="btn btn--primary newsletter__button">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <button class="back-to-top hidden" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m18 15-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
